@@ -1,0 +1,25 @@
+# Ignorar binarios nativos
+SistemaVenta.AplicacionWeb/Utilidades/LibreriaPDF/*.dll
+SistemaVenta.AplicacionWeb/Utilidades/LibreriaPDF/*.dylib
+SistemaVenta.AplicacionWeb/Utilidades/LibreriaPDF/*.so
+
+# Ignorar archivos de configuración local
+SistemaVenta.AplicacionWeb/Properties/launchSettings.json
+
+# Ignorar carpetas de dependencias de terceros (si se usan gestores de paquetes)
+SistemaVenta.AplicacionWeb/wwwroot/vendor/
+
+# Ignorar archivos de objetos y binarios
+*.obj
+*.bin
+
+# Ignorar carpetas de compilación
+bin/
+obj/
+
+# Otros archivos comunes a ignorar en .NET
+*.user
+*.suo
+*.cache
+*.log
+*.vs/
